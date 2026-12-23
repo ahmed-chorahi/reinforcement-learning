@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Reinforcement Learning for LLMs: Beginner to Advanced
 
 This repo covers RL **only as it is used to train large language models**.
