@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Reinforcement Learning for LLMs: Beginner to Advanced
 
 This repo covers RL **only as it is used to train large language models**.
@@ -31,3 +32,6 @@ The scores show how the mechanics work. They do **not** rank the algorithms on r
 
 ## Study method
 Read the folder README, then the notes, run the code, work through `math.md`, then do the exercises.
+=======
+# reinforcement-learning
+>>>>>>> 71852e95b2a2b917790a9c1536e76691d27a13de
