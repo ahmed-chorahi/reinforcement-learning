@@ -1,0 +1,6 @@
+torch>=2.2
+# only for the *_trl.py real-model scripts:
+transformers
+trl
+datasets
+accelerate
